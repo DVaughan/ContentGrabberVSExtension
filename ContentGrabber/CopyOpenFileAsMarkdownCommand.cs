@@ -93,8 +93,14 @@ namespace ContentGrabber
 
 				var formatter = new MarkdownFileFormatter();
 
-				string markdown = formatter.BuildMarkdown(
-					new[] { file });
+				var options
+					= (ContentGrabberOptions)package.GetDialogPage(
+						typeof(ContentGrabberOptions));
+
+				string markdown
+					= formatter.BuildMarkdown(
+						new[] { file },
+						options.IncludeFullFilePaths);
 
 				if (string.IsNullOrWhiteSpace(markdown))
 				{

@@ -9,8 +9,9 @@ namespace ContentGrabber
 	[PackageRegistration(UseManagedResourcesOnly = true, AllowsBackgroundLoading = true)]
 	[InstalledProductRegistration(
 		"ContentGrabber",
-		"Copy selected or open file contents as markdown", "1.2")]
+		"Copy selected or open file contents as markdown", "1.3")]
 	[ProvideMenuResource("Menus.ctmenu", 1)]
+	[ProvideOptionPage(typeof(ContentGrabberOptions), "Content Grabber", "General", 0, 0, false)]
 	[Guid(PackageGuidString)]
 	public sealed class ContentGrabberPackage : AsyncPackage
 	{

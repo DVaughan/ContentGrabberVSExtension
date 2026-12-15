@@ -97,7 +97,13 @@ namespace ContentGrabber
 					return;
 				}
 
-				string markdown = formatter.BuildMarkdown(selectedFiles);
+				var options = (ContentGrabberOptions)package.GetDialogPage(
+					typeof(ContentGrabberOptions));
+
+				string markdown
+					= formatter.BuildMarkdown(
+						selectedFiles,
+						options.IncludeFullFilePaths);
 
 				if (string.IsNullOrWhiteSpace(markdown))
 				{

@@ -45,6 +45,9 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="ContentGrabberOptions.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="CopyAllOpenFilesAsMarkdownCommand.cs" />
     <Compile Include="CopyContentAsMarkdownCommand.cs" />
     <Compile Include="CopyOpenFileAsMarkdownCommand.cs" />

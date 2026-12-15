@@ -40,7 +40,8 @@ namespace ContentGrabber
 				[".sln"]          = "text",
 			};
 
-		public string BuildMarkdown(IReadOnlyList<SelectedFile> files)
+		public string BuildMarkdown(IReadOnlyList<SelectedFile> files,
+									bool includeFullFilePaths)
 		{
 			var builder = new StringBuilder();
 
@@ -66,7 +67,17 @@ namespace ContentGrabber
 					builder.AppendLine("Project: " + file.ProjectName);
 				}
 
-				builder.AppendLine(file.DisplayPath + ":");
+				if (includeFullFilePaths)
+				{
+					builder.AppendLine("Relative path: " + file.DisplayPath);
+					builder.AppendLine("Full path: "     + file.FullPath);
+				}
+				else
+				{
+					builder.AppendLine(file.DisplayPath + ":");
+				}
+
+				builder.AppendLine(); // Blank line before code fence
 				builder.AppendLine("```"            + language);
 				builder.AppendLine(EscapeFenceContent(content));
 				builder.AppendLine("```");
