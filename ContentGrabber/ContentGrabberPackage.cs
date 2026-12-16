@@ -6,10 +6,12 @@ using Microsoft.VisualStudio.Shell;
 
 namespace ContentGrabber
 {
-	[PackageRegistration(UseManagedResourcesOnly = true, AllowsBackgroundLoading = true)]
+	/* NOTE: The productId must be kept in sync with source.extension.vsixmanifest */
 	[InstalledProductRegistration(
 		"ContentGrabber",
-		"Copy selected or open file contents as markdown", "1.3")]
+		"Copy selected or open file contents as markdown",
+		"1.4")]
+	[PackageRegistration(UseManagedResourcesOnly = true, AllowsBackgroundLoading = true)]
 	[ProvideMenuResource("Menus.ctmenu", 1)]
 	[ProvideOptionPage(typeof(ContentGrabberOptions), "Content Grabber", "General", 0, 0, false)]
 	[Guid(PackageGuidString)]

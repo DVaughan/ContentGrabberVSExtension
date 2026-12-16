@@ -111,7 +111,7 @@ namespace ContentGrabber
 					return;
 				}
 
-				Clipboard.SetText(markdown);
+				MarkdownClipboard.SetText(markdown);
 			}
 			catch (Exception ex)
 			{

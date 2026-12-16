@@ -51,6 +51,7 @@
     <Compile Include="CopyAllOpenFilesAsMarkdownCommand.cs" />
     <Compile Include="CopyContentAsMarkdownCommand.cs" />
     <Compile Include="CopyOpenFileAsMarkdownCommand.cs" />
+    <Compile Include="MarkdownClipboard.cs" />
     <Compile Include="MarkdownFileFormatter.cs" />
     <Compile Include="OpenDocumentContentReader.cs" />
     <Compile Include="OpenFileCollector.cs" />
